@@ -1,0 +1,49 @@
+/* SECTION HERO */
+.hero {
+  background-image: url(resto.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 85vh;
+  padding: 20px;
+}
+
+/* NAVBAR */
+.navbar-brand {
+  font-size: 1.7rem;
+  color: #ff9500;
+}
+
+.nav-link {
+  font-size: 1.1rem;
+}
+
+/* TITRES */
+h2 {
+  font-weight: bold;
+  color: #333;
+}
+
+/* CARTES MENU */
+.card img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+/* SECTION À PROPOS */
+#apropos img {
+  border-radius: 15px;
+}
+
+/* FOOTER */
+footer i {
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+footer i:hover {
+  color: #ff9500;
+}
